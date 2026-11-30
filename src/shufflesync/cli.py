@@ -1,4 +1,4 @@
-"""shufflesync CLI: download a Spotify playlist and mirror it to a shuffle."""
+"""shufflesync CLI: download a Spotify playlist and sync it to an iPod (shuffle 2G or nano 1-3G)."""
 import argparse
 import re
 import subprocess
@@ -14,7 +14,7 @@ CACHE_DIR = Path.home() / ".shufflesync" / "cache"
 def main(argv: Optional[List[str]] = None) -> int:
     parser = argparse.ArgumentParser(
         prog="shufflesync",
-        description="Download a Spotify playlist and mirror it onto an iPod (2nd-gen shuffle or 1st-3rd gen nano).",
+        description="Download a Spotify playlist and sync it onto an iPod (2nd-gen shuffle or 1st-3rd gen nano).",
         epilog=(
             'Quote the URL — it usually contains "?si=..." and the shell will '
             "otherwise mangle it:\n"

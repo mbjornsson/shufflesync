@@ -1,6 +1,6 @@
 # shufflesync
 
-Download a Spotify playlist and mirror it onto an iPod — no iTunes required.
+Download a Spotify playlist and put it on an iPod — no iTunes required.
 shufflesync auto-detects the attached device and writes the right database
 format for it.
 
@@ -102,6 +102,8 @@ uv add <package>      # add a dependency (updates pyproject.toml + uv.lock)
 ## Notes
 - Spotify audio is DRM-protected; like all such tools, `spotdl` matches each
   track and downloads audio from YouTube tagged with Spotify metadata.
-- Mirror sync wipes existing music on the device every run.
+- The iPod shuffle, and the nano with `--wipe`, are fully replaced: existing
+  music on the device is erased on every such run. A plain nano sync only
+  adds or refreshes the given playlist.
 - If the playlist exceeds device capacity, tracks are added in order until full
   and the rest are skipped with a warning.

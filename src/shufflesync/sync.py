@@ -1,4 +1,8 @@
-"""Mirror a list of audio files onto an iPod: wipe, copy, write the database."""
+"""Sync audio files onto an iPod.
+
+mirror_sync: wipe, copy, write the database (shuffle always; nano with --wipe).
+add_sync: nano-only; add or refresh one playlist, keeping the rest of the library.
+"""
 import datetime
 import shutil
 from pathlib import Path
